@@ -25,7 +25,7 @@ window.VERTEX_ANALYTICS = {
 };
 ```
 
-Replace both placeholder values, save, commit, and deploy to Vercel. These IDs are intended to be present in browser code; do not put API secrets in this file.
+Replace both placeholder values, save, commit, and deploy to Cloudflare Pages. These IDs are intended to be present in browser code; do not put API secrets in this file.
 
 ## 3. Verify after deployment
 
@@ -34,6 +34,6 @@ Replace both placeholder values, save, commit, and deploy to Vercel. These IDs a
 3. Click the WhatsApp, portfolio, and cost-estimate buttons. In GA4, inspect **Admin > DebugView** or **Reports > Engagement > Events** for their events.
 4. In Clarity, allow time for sessions and heatmaps to populate; this can take a short while.
 
-## Vercel note
+## Cloudflare Pages note
 
-This is a static HTML project, so browser-side tracking IDs cannot be read directly from Vercel environment variables at runtime. The analytics IDs above are public identifiers and are deliberately kept in `analytics-config.js`. Do not add private API keys or service-account credentials to the frontend.
+This is a static HTML project, so browser-side tracking IDs cannot be read directly from Cloudflare environment variables at runtime. The analytics IDs above are public identifiers and are deliberately kept in `analytics-config.js`. Do not add private API keys or service-account credentials to the frontend.
