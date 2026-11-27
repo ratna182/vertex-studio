@@ -797,6 +797,16 @@ figcaption,
 .form-desc {
   margin: 24px 0;
 }
+.map-embed {
+  margin-top: 18px;
+  overflow: hidden;
+}
+.map-embed iframe {
+  display: block;
+  width: 100%;
+  height: clamp(220px, 32vw, 360px);
+  border: 0;
+}
 #subscribeForm {
   display: grid;
   gap: 12px;
